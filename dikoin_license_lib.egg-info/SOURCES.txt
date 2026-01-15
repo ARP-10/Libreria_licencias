@@ -1,0 +1,15 @@
+README.md
+pyproject.toml
+dikoin_license_lib.egg-info/PKG-INFO
+dikoin_license_lib.egg-info/SOURCES.txt
+dikoin_license_lib.egg-info/dependency_links.txt
+dikoin_license_lib.egg-info/top_level.txt
+license_lib/__init__.py
+license_lib/config.py
+license_lib/dates.py
+license_lib/errors.py
+license_lib/manager.py
+license_lib/paths.py
+license_lib/qt_adapter.py
+license_lib/secret.py
+license_lib/validator.py
